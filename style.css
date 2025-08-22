@@ -1,0 +1,101 @@
+:root {
+    --McRed: #DB0007;
+    --McYellow: #ffbc0d;
+}
+
+.header {
+    box-shadow: 0px 0px 10px 0px rgba(188, 188, 188, 0.34);
+}
+
+.navbar-brand {
+    margin: 0%;
+    padding: 0%;
+}
+
+.bar-button {
+    background-color: white;
+    border: none;
+    color: #292929;
+    margin: 5px 0px;
+    font-family: "Speedee", Sans-serif;
+}
+
+
+.search-icon {
+    width: 15px;
+    height: 15px;
+}
+
+.location-icon {
+    width: 15px;
+    height: 20px;
+}
+
+.delivery-btn {
+    background-color: var(--McYellow) !important;
+    color: black;
+    border-radius: 5px;
+    padding: 10px !important;
+}
+
+.second-bar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+.second-bar button {
+    background-color: white;
+    border: none;
+    padding: 10px 10px 0px 10px;
+    font-size: 18px;
+    margin: 5px 0px 0px 0px;
+    color: #292929;
+    font-family: "Speedee", Sans-serif;
+    border-bottom: 5px solid transparent;
+}
+
+.second-bar button:hover {
+    border-bottom: 5px solid var(--McRed);
+}
+
+.slider {
+    margin-top: 40px;
+    margin-bottom: 40px;
+}
+
+.card-body {
+    height: 300px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-around;
+}
+
+.card {
+    margin-bottom: 15px;
+    padding: 0px;
+}
+
+.card-title {
+    color: var(--McRed);
+    font-weight: bolder;
+}
+
+.btn {
+    background-color: var(--McYellow);
+    padding: 15px 24px 10px 24px !important;
+}
+
+.btn:hover {
+    background-color: var(--McYellow);
+}
+
+
+ul {
+    list-style: none;
+}
+
+li {
+    margin: 5px;
+}
